@@ -1,0 +1,8 @@
+Package ()
+{
+    "com.qti.sensormodule.semco_s5k3m5.bin",
+    "com.qti.tuned.semco_s5k3m5.bin",
+    0x0000000000160020,
+    0x0000000030D50000,
+    0x0000000000000000,
+},

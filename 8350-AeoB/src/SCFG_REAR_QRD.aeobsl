@@ -1,8 +1,8 @@
 Package ()
 {
-    "com.surface.sensormodule.rfc_ov13858.bin",
-    "com.surface.tuned.rfc_ov13858.bin",
-    0x0000000000150020,
-    0x00000000D855300B,
+    "com.qti.sensormodule.sunny_imx586.bin",
+    "com.qti.tuned.sunny_imx586.bin",
+    0x0000000000160034,
+    0x0000000005860016,
     0x0000000000000000,
 },

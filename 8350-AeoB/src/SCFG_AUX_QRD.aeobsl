@@ -1,8 +1,8 @@
 Package ()
 {
-    "com.surface.sensormodule.aux_vd55g0.bin",
-    "com.surface.tuned.aux_vd55g0.bin",
+    "com.qti.sensormodule.liteon_ov7251.bin",
+    "com.qti.tuned.liteon_ov7251.bin",
     0x00000000001500C0,
-    0x0000000030470000,
+    0x000000007750300A,
     0x0000000000000000,
 },

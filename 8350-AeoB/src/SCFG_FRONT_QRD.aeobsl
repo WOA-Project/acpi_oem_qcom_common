@@ -1,8 +1,8 @@
 Package ()
 {
-    "com.surface.sensormodule.ffc_ov5693.bin",
-    "com.surface.tuned.ffc_ov5693.bin",
-    0x000000000015006C,
-    0x000000005690300A,
+    "com.qti.sensormodule.akerr_ov2740.bin",
+    "com.qti.tuned.akerr_ov2740.bin",
+    0x000000000016006C,
+    0x000000002740300B,
     0x0000000000000000,
 },

@@ -100,7 +100,7 @@ Package ()
             Package ()
             {
                 "GmemSize",
-                0x0000000000400000,
+                0x0000000000180000,
             },
             Package ()
             {
@@ -859,7 +859,34 @@ Package ()
                     "CLOCK",
                     Package ()
                     {
+                        "mdss_0_disp_cc_mdss_rscc_vsync_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
                         "mdss_0_disp_cc_mdss_rscc_ahb_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_vsync_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
                         0x0000000000000002,
                     },
                 },
@@ -932,7 +959,34 @@ Package ()
                     "CLOCK",
                     Package ()
                     {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_vsync_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
                         "mdss_0_disp_cc_mdss_rscc_ahb_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rscc_vsync_clk",
                         0x0000000000000001,
                     },
                 },
@@ -960,7 +1014,34 @@ Package ()
                     "CLOCK",
                     Package ()
                     {
+                        "mdss_0_disp_cc_mdss_rscc_vsync_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
                         "mdss_0_disp_cc_mdss_rscc_ahb_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_vsync_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
                         0x0000000000000002,
                     },
                 },
@@ -1168,7 +1249,34 @@ Package ()
                     "CLOCK",
                     Package ()
                     {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_vsync_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
                         "mdss_0_disp_cc_mdss_rscc_ahb_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rscc_vsync_clk",
                         0x0000000000000001,
                     },
                 },
@@ -1267,6 +1375,17 @@ Package ()
                 0x0000000000000000,
                 Package ()
                 {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000003,
+                        0x000000001B6B0B00,
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
                     "BUSARB",
                     Package ()
                     {
@@ -1282,6 +1401,17 @@ Package ()
             {
                 "PSTATE",
                 0x0000000000000001,
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000003,
+                        0x0000000014904840,
+                        0x0000000000000001,
+                    },
+                },
                 Package ()
                 {
                     "BUSARB",
@@ -1301,6 +1431,17 @@ Package ()
                 0x0000000000000002,
                 Package ()
                 {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000003,
+                        0x0000000011E1A300,
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
                     "BUSARB",
                     Package ()
                     {
@@ -1316,6 +1457,17 @@ Package ()
             {
                 "PSTATE",
                 0x0000000000000003,
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000003,
+                        0x000000000BEBC200,
+                        0x0000000000000001,
+                    },
+                },
                 Package ()
                 {
                     "BUSARB",
@@ -1335,6 +1487,17 @@ Package ()
                 0x0000000000000004,
                 Package ()
                 {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000003,
+                        0x0000000008F0D180,
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
                     "BUSARB",
                     Package ()
                     {
@@ -1350,6 +1513,17 @@ Package ()
             {
                 "PSTATE",
                 0x0000000000000005,
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000003,
+                        0x0000000005F5E100,
+                        0x0000000000000001,
+                    },
+                },
                 Package ()
                 {
                     "BUSARB",
@@ -1369,6 +1543,17 @@ Package ()
                 0x0000000000000006,
                 Package ()
                 {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000003,
+                        0x00000000051BE56E,
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
                     "BUSARB",
                     Package ()
                     {
@@ -1386,6 +1571,17 @@ Package ()
                 0x0000000000000007,
                 Package ()
                 {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000003,
+                        0x000000000124F800,
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
                     "BUSARB",
                     Package ()
                     {
@@ -1401,6 +1597,17 @@ Package ()
             {
                 "PSTATE",
                 0x0000000000000008,
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000003,
+                        0x0000000000000000,
+                        0x0000000000000001,
+                    },
+                },
                 Package ()
                 {
                     "BUSARB",
@@ -2438,6 +2645,42 @@ Package ()
                     "CLOCK",
                     Package ()
                     {
+                        "mdss_0_disp_cc_mdss_rot_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_vsync_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rscc_vsync_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
                         "mdss_0_disp_cc_mdss_rscc_ahb_clk",
                         0x0000000000000002,
                     },
@@ -2517,7 +2760,43 @@ Package ()
                     "CLOCK",
                     Package ()
                     {
+                        "mdss_0_disp_cc_mdss_rot_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_vsync_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
                         "mdss_0_disp_cc_mdss_rscc_ahb_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rscc_vsync_clk",
                         0x0000000000000001,
                     },
                 },
@@ -2565,6 +2844,42 @@ Package ()
                     {
                         0x0000000000000003,
                         0x0000000000000037,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rot_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_vsync_clk",
+                        0x0000000000000002,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rscc_vsync_clk",
+                        0x0000000000000002,
                     },
                 },
                 Package ()
@@ -2795,7 +3110,43 @@ Package ()
                     "CLOCK",
                     Package ()
                     {
+                        "mdss_0_disp_cc_mdss_rot_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_mdp_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_vsync_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
                         "mdss_0_disp_cc_mdss_rscc_ahb_clk",
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rscc_vsync_clk",
                         0x0000000000000001,
                     },
                 },
@@ -2957,6 +3308,17 @@ Package ()
                 0x0000000000000000,
                 Package ()
                 {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rot_clk",
+                        0x0000000000000003,
+                        0x000000001B6B0B00,
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
                     "BUSARB",
                     Package ()
                     {
@@ -2972,6 +3334,17 @@ Package ()
             {
                 "PSTATE",
                 0x0000000000000001,
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rot_clk",
+                        0x0000000000000003,
+                        0x0000000014904840,
+                        0x0000000000000001,
+                    },
+                },
                 Package ()
                 {
                     "BUSARB",
@@ -2991,6 +3364,17 @@ Package ()
                 0x0000000000000002,
                 Package ()
                 {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rot_clk",
+                        0x0000000000000003,
+                        0x0000000011E1A300,
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
                     "BUSARB",
                     Package ()
                     {
@@ -3006,6 +3390,17 @@ Package ()
             {
                 "PSTATE",
                 0x0000000000000003,
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rot_clk",
+                        0x0000000000000003,
+                        0x000000000BEBC200,
+                        0x0000000000000001,
+                    },
+                },
                 Package ()
                 {
                     "BUSARB",
@@ -3025,6 +3420,17 @@ Package ()
                 0x0000000000000004,
                 Package ()
                 {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rot_clk",
+                        0x0000000000000003,
+                        0x000000000124F800,
+                        0x0000000000000001,
+                    },
+                },
+                Package ()
+                {
                     "BUSARB",
                     Package ()
                     {
@@ -3040,6 +3446,17 @@ Package ()
             {
                 "PSTATE",
                 0x0000000000000005,
+                Package ()
+                {
+                    "CLOCK",
+                    Package ()
+                    {
+                        "mdss_0_disp_cc_mdss_rot_clk",
+                        0x0000000000000003,
+                        0x0000000000000000,
+                        0x0000000000000001,
+                    },
+                },
                 Package ()
                 {
                     "BUSARB",
@@ -12150,16 +12567,16 @@ Package ()
         0x0000000000000003,
         "GRAPHICS_FREQ_CONTROL",
         "CORE_CLOCK",
-        0x0000000000000009,
+        0x000000000000000B,
         0x0000000000000008,
         "TRUE",
-        0x0000000000000006,
-        0x0000000000000006,
+        0x0000000000000008,
+        0x0000000000000008,
         Package ()
         {
             "PSTATE",
             0x0000000000000000,
-            0x0000000029209080,
+            0x0000000032116200,
             0x0000000000000000,
             Package ()
             {
@@ -12169,7 +12586,7 @@ Package ()
             Package ()
             {
                 0x00000000000001A0,
-                0x00000000882C5FFD,
+                0x00000000882A5FFD,
                 0x0000000000000000,
                 0x0000000000000000,
                 0x0000000000000000,
@@ -12182,31 +12599,8 @@ Package ()
         {
             "PSTATE",
             0x0000000000000001,
-            0x00000000270A81C0,
+            0x000000002E5F5680,
             0x0000000000000001,
-            Package ()
-            {
-                "GPU",
-                0x000000000000005F,
-            },
-            Package ()
-            {
-                0x0000000000000180,
-                0x00000000882C5FFD,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-            },
-        },
-        Package ()
-        {
-            "PSTATE",
-            0x0000000000000002,
-            0x000000002625A000,
-            0x0000000000000002,
             Package ()
             {
                 "GPU",
@@ -12214,8 +12608,31 @@ Package ()
             },
             Package ()
             {
+                0x0000000000000180,
+                0x00000000A82A5FFD,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+            },
+        },
+        Package ()
+        {
+            "PSTATE",
+            0x0000000000000002,
+            0x000000002BFCFC80,
+            0x0000000000000002,
+            Package ()
+            {
+                "GPU",
+                0x0000000000000058,
+            },
+            Package ()
+            {
                 0x0000000000000140,
-                0x00000000882C5FFD,
+                0x00000000A82A5FFD,
                 0x0000000000000000,
                 0x0000000000000000,
                 0x0000000000000000,
@@ -12228,17 +12645,17 @@ Package ()
         {
             "PSTATE",
             0x0000000000000003,
-            0x00000000241ED380,
+            0x00000000284AF100,
             0x0000000000000003,
             Package ()
             {
                 "GPU",
-                0x0000000000000057,
+                0x0000000000000050,
             },
             Package ()
             {
                 0x0000000000000100,
-                0x00000000882E5FFD,
+                0x00000000882B5FFD,
                 0x0000000000000000,
                 0x0000000000000000,
                 0x0000000000000000,
@@ -12251,31 +12668,8 @@ Package ()
         {
             "PSTATE",
             0x0000000000000004,
-            0x00000000209A8EC0,
+            0x00000000243D5800,
             0x0000000000000004,
-            Package ()
-            {
-                "GPU",
-                0x000000000000004F,
-            },
-            Package ()
-            {
-                0x00000000000000E0,
-                0x00000000882E5FFD,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-            },
-        },
-        Package ()
-        {
-            "PSTATE",
-            0x0000000000000005,
-            0x000000001DCD6500,
-            0x0000000000000005,
             Package ()
             {
                 "GPU",
@@ -12283,8 +12677,31 @@ Package ()
             },
             Package ()
             {
+                0x00000000000000E0,
+                0x00000000A82B5FFD,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+            },
+        },
+        Package ()
+        {
+            "PSTATE",
+            0x0000000000000005,
+            0x00000000202FBF00,
+            0x0000000000000005,
+            Package ()
+            {
+                "GPU",
+                0x0000000000000040,
+            },
+            Package ()
+            {
                 0x00000000000000C0,
-                0x00000000882E5FFD,
+                0x00000000A82C5FFD,
                 0x0000000000000000,
                 0x0000000000000000,
                 0x0000000000000000,
@@ -12297,16 +12714,85 @@ Package ()
         {
             "PSTATE",
             0x0000000000000006,
-            0x0000000018701A80,
+            0x000000001D4410C0,
             0x0000000000000006,
             Package ()
             {
                 "GPU",
-                0x000000000000003B,
+                0x000000000000003A,
+            },
+            Package ()
+            {
+                0x0000000000000090,
+                0x00000000A82C5FFD,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+            },
+        },
+        Package ()
+        {
+            "PSTATE",
+            0x0000000000000007,
+            0x000000001A67A4C0,
+            0x0000000000000007,
+            Package ()
+            {
+                "GPU",
+                0x0000000000000035,
             },
             Package ()
             {
                 0x0000000000000080,
+                0x00000000A82D5FFD,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+            },
+        },
+        Package ()
+        {
+            "PSTATE",
+            0x0000000000000008,
+            0x00000000169714C0,
+            0x0000000000000008,
+            Package ()
+            {
+                "GPU",
+                0x000000000000002D,
+            },
+            Package ()
+            {
+                0x0000000000000050,
+                0x00000000882E5FFD,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+                0x0000000000000000,
+            },
+        },
+        Package ()
+        {
+            "PSTATE",
+            0x0000000000000009,
+            0x0000000012C684C0,
+            0x0000000000000009,
+            Package ()
+            {
+                "GPU",
+                0x0000000000000000,
+            },
+            Package ()
+            {
+                0x0000000000000040,
                 0x00000000882F5FFD,
                 0x0000000000000000,
                 0x0000000000000000,
@@ -12319,32 +12805,9 @@ Package ()
         Package ()
         {
             "PSTATE",
-            0x0000000000000007,
-            0x000000001017DF80,
-            0x0000000000000007,
-            Package ()
-            {
-                "GPU",
-                0x0000000000000000,
-            },
-            Package ()
-            {
-                0x0000000000000040,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-                0x0000000000000000,
-            },
-        },
-        Package ()
-        {
-            "PSTATE",
-            0x0000000000000008,
+            0x000000000000000A,
             0x0000000000000000,
-            0x0000000000000008,
+            0x000000000000000A,
             Package ()
             {
                 "GPU",
@@ -12625,7 +13088,7 @@ Package ()
         {
             "PSTATE",
             0x0000000000000000,
-            0x000000001DCD6500,
+            0x000000001B6B0B00,
             0x0000000000000001,
             Package ()
             {
@@ -12637,7 +13100,7 @@ Package ()
         {
             "PSTATE",
             0x0000000000000001,
-            0x00000000165A0BC0,
+            0x0000000014904840,
             0x0000000000000002,
             Package ()
             {
@@ -12697,7 +13160,7 @@ Package ()
         {
             "PSTATE",
             0x0000000000000006,
-            0x00000000051BD4B0,
+            0x00000000051BE56E,
             0x0000000000000003,
             Package ()
             {
@@ -13519,7 +13982,7 @@ Package ()
         {
             "PSTATE",
             0x0000000000000000,
-            0x000000001DCD6500,
+            0x000000001B6B0B00,
             0x0000000000000001,
             Package ()
             {
@@ -13531,7 +13994,7 @@ Package ()
         {
             "PSTATE",
             0x0000000000000001,
-            0x00000000165A0BC0,
+            0x0000000014904840,
             0x0000000000000002,
             Package ()
             {
@@ -16472,7 +16935,7 @@ Package ()
         Package ()
         {
             "GpuResetValue",
-            0x0000000018701A80,
+            0x00000000169714C0,
         },
         Package ()
         {
